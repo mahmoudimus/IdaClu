@@ -98,14 +98,14 @@ class ScriptEnv():
         return "\n".join(env_repr)
 
     def get_banner(self):
-        banner = "                                      \n" \
-               + "     ____    __      ________         \n" \
-               + "    /  _/___/ /___ _/ ____/ /_  __    \n" \
-               + "    / // __  / __ `/ /   / / / / /    \n" \
-               + "  _/ // /_/ / /_/ / /___/ / /_/ /     \n" \
-               + " /___/\__,_/\__,_/\____/_/\__,_/      \n" \
-               + "         by Sergejs Harlamovs         \n" \
-               + "                                      \n"
+        banner = r"                                      \n" \
+               + r"     ____    __      ________         \n" \
+               + r"    /  _/___/ /___ _/ ____/ /_  __    \n" \
+               + r"    / // __  / __ `/ /   / / / / /    \n" \
+               + r"  _/ // /_/ / /_/ / /___/ / /_/ /     \n" \
+               + r" /___/\__,_/\__,_/\____/_/\__,_/      \n" \
+               + r"         by Sergejs Harlamovs         \n" \
+               + r"                                      \n"
         return banner
 
     def get_script_mode(self):  # in case of certainty of IDA environment
